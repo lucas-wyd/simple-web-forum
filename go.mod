@@ -1,4 +1,4 @@
-module github.com/WANG-YIDA/CVWO_Web_Forum
+module github.com/lucas-wyd/simple-web-forum
 
 go 1.18
 

@@ -4,7 +4,7 @@ import (
 	"database/sql"
 	"time"
 
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/models"
+	"github.com/lucas-wyd/simple-web-forum/internal/models"
 )
   
 func GetUsernameByUserID(db *sql.DB, user_id int) (string, error) {

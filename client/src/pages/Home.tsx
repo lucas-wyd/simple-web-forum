@@ -58,7 +58,7 @@ const Home: React.FC = () => {
                         hideButton();
                         typewriter
                             .changeDelay(40)
-                            .typeString("Welcome To CVWO Web Forum")
+                            .typeString("Welcome To Simple Web Forum")
                             .callFunction(showButton)
                             .start();
                     }}

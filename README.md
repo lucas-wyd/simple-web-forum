@@ -1,10 +1,10 @@
-# CVWO Web Forum
+# Simple Web Forum
 
 A full-stack web forum application built with Go (backend) and React (frontend).
 
-Public Link: https://cvwo-web-forum-jc0a.onrender.com 
+Live site: https://cvwo-web-forum-jc0a.onrender.com
 
-*Note that it might take some time for Render to initialize and stabilize the web services*
+*The Render URL retains the original deployment slug, but the application is named Simple Web Forum.*
 
 ## Table of Contents
 
@@ -29,7 +29,7 @@ Public Link: https://cvwo-web-forum-jc0a.onrender.com
 ### 1. Clone the repository
 
 ```sh
-git clone https://github.com/WANG-YIDA/CVWO_Web_Forum.git
+git clone https://github.com/lucas-wyd/simple-web-forum.git
 ```
 
 ### 2. Environment Variables
@@ -99,7 +99,7 @@ PORT=8000 # Backend
 ## Project Structure
 
 ```
-CVWO_Web_Forum/
+simple-web-forum/
 ├── client/           # React frontend
 ├── internal/         # Go backend (API, models, handlers, etc.)
 ├── cmd/server/       # Go server entry point

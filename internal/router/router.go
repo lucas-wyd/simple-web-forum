@@ -4,7 +4,7 @@ import (
 	"database/sql"
 	"os"
 
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/routes"
+	"github.com/lucas-wyd/simple-web-forum/internal/routes"
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/cors"
 	"github.com/joho/godotenv"

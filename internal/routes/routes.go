@@ -5,11 +5,11 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/api"
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/handlers/auth"
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/handlers/comments"
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/handlers/posts"
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/handlers/topics"
+	"github.com/lucas-wyd/simple-web-forum/internal/api"
+	"github.com/lucas-wyd/simple-web-forum/internal/handlers/auth"
+	"github.com/lucas-wyd/simple-web-forum/internal/handlers/comments"
+	"github.com/lucas-wyd/simple-web-forum/internal/handlers/posts"
+	"github.com/lucas-wyd/simple-web-forum/internal/handlers/topics"
 	"github.com/go-chi/chi/v5"
 )
 

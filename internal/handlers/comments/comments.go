@@ -4,8 +4,8 @@ import (
 	"database/sql"
 	"net/http"
 
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/api"
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/handlers"
+	"github.com/lucas-wyd/simple-web-forum/internal/api"
+	"github.com/lucas-wyd/simple-web-forum/internal/handlers"
 )
 
 func HandleCreateComment(w http.ResponseWriter, r *http.Request, db *sql.DB) (*api.Response, error) {

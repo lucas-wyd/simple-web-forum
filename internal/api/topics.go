@@ -9,8 +9,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/dataaccess"
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/models"
+	"github.com/lucas-wyd/simple-web-forum/internal/dataaccess"
+	"github.com/lucas-wyd/simple-web-forum/internal/models"
 	"github.com/go-chi/chi/v5"
 	"github.com/pkg/errors"
 )

@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/database"
-	"github.com/WANG-YIDA/CVWO_Web_Forum/internal/router"
+	"github.com/lucas-wyd/simple-web-forum/internal/database"
+	"github.com/lucas-wyd/simple-web-forum/internal/router"
 	"github.com/joho/godotenv"
 )
 
