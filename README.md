@@ -6,6 +6,8 @@ Live site: https://cvwo-web-forum-jc0a.onrender.com
 
 *The Render URL retains the original deployment slug, but the application is named Simple Web Forum.*
 
+<img width="1011" height="763" alt="PixPin_2026-12-29_22-05-59" src="https://github.com/user-attachments/assets/89ed66ee-4dec-48ef-82ac-53f5246deaa5" />
+
 ## Table of Contents
 
 - Features
